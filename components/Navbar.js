@@ -437,7 +437,7 @@ export default function Navbar({ categories = [], products = [], whatsappNumber 
                   Orders
                 </Link>
 
-                <button
+                {/* <button
                   type="button"
                   onClick={openEnquiry}
                   className="text-[13px] font-normal tracking-[1.5px] uppercase transition-colors"
@@ -446,7 +446,7 @@ export default function Navbar({ categories = [], products = [], whatsappNumber 
                   onMouseLeave={(e) => (e.currentTarget.style.color = INK)}
                 >
                   Bulk Enquiry
-                </button>
+                </button> */}
               </nav>
             </div>
 
@@ -672,7 +672,7 @@ export default function Navbar({ categories = [], products = [], whatsappNumber 
               </span>
             </Link>
 
-            <button
+            {/* <button
               type="button"
               onClick={openEnquiry}
               className="flex items-center justify-between py-3.5 text-[14px] tracking-[1.5px] uppercase text-left"
@@ -682,7 +682,7 @@ export default function Navbar({ categories = [], products = [], whatsappNumber 
                 <MessageCircle size={16} strokeWidth={1.5} />
                 Bulk Enquiry
               </span>
-            </button>
+            </button> */}
 
             <Link
               href="/wishlist"
